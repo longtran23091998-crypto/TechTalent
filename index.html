@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>TechTalent - Đăng ký ứng tuyển</title>
+</head>
+
+<body>
+
+    <h1>TechTalent Recruitment Portal</h1>
+
+    <h2>Phiếu đăng ký ứng tuyển</h2>
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Thông tin cá nhân</legend>
+            <p>
+                <label for="fullname">Họ và tên:</label><br>
+                <input type="text" id="fullname" name="fullname" required>
+            </p> <br>
+               <p>
+                <label for="password">Mật khẩu hệ thống:</label><br>
+                <input type="password" id="password" name="password" required>
+            </p> <br>
+              <p>
+                <label for="email"> Email liên hệ:</label><br>
+                <input type="email" id="email" name="email" required>
+            </p><br>
+             <p>Giới tính: </p>
+        <input type="radio" name="gioitinh" value="nam"> Nam
+        <input type="radio" name="gioitinh" value="nu"> Nữ
+        <br>
+
+        <fieldset>
+            <legend>Thông tin ứng tuyển</legend>
+
+            <p>
+                <label for="position">Vị trí ứng tuyển:</label><br>
+                <select id="position" name="position">
+                    <option>Frontend Developer</option>
+                    <option>Backend Developer</option>
+                    <option>Fullstack Developer</option>
+                    <option>QA Engineer</option>
+                    <option>Business Analyst</option>
+                </select>
+            </p>
+            <p>
+    <label for="cv">Upload CV:</label><br>
+    <input 
+        type="file" 
+        id="cv" 
+        name="cv" 
+        accept=".pdf,.doc,.docx" 
+        required>
+</p>
+        </fieldset>
+
+ </form>
+
+        <input type="submit" value="Gửi hồ sơ">
+        <input type="reset" value="Làm lại">
+
+</body>
+
+</html>
